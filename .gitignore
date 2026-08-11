@@ -32,3 +32,6 @@ AI-COORDINATION.md
 # Live coordination state — ignore only once the cross-session comms method replaces it:
 # CLAIMS.md
 # comms/from-*.md
+
+# session scaffolding stays off GitHub (cruft standard)
+docs/OUTREACH_INFRA_HANDOFF.md
