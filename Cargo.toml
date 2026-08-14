@@ -16,6 +16,7 @@ members = [
     "crates/salesman-api",
     "crates/salesman-detector",
     "crates/salesman-receipts",
+    "crates/salesman-quote",
 ]
 
 [workspace.package]
